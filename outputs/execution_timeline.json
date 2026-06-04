@@ -1,0 +1,207 @@
+{
+  "generated_at": "2026-06-04T18:58:57.702668",
+  "kpis": {
+    "summary": {
+      "total_tasks": 10,
+      "completed_tasks": 10,
+      "missed_tasks": 0,
+      "completion_rate": 100.0,
+      "on_time_rate": 100.0,
+      "on_time_count": 10
+    },
+    "profit": {
+      "total_earned": 1620,
+      "total_lost": 0,
+      "total_potential": 1620,
+      "efficiency_percentage": 100.0
+    },
+    "lateness": {
+      "total_lateness_hours": 0,
+      "average_lateness_hours": 0,
+      "tasks_late_count": 0,
+      "max_lateness_hours": 0
+    },
+    "utilization": {
+      "R2": 5.0,
+      "R1": 16.0,
+      "R3": 10.0,
+      "R4": 3.0,
+      "R5": 2.0
+    },
+    "priority_breakdown": {
+      "5": {
+        "total": 2,
+        "completed": 2,
+        "on_time": 2
+      },
+      "8": {
+        "total": 1,
+        "completed": 1,
+        "on_time": 1
+      },
+      "7": {
+        "total": 2,
+        "completed": 2,
+        "on_time": 2
+      },
+      "6": {
+        "total": 2,
+        "completed": 2,
+        "on_time": 2
+      },
+      "9": {
+        "total": 1,
+        "completed": 1,
+        "on_time": 1
+      },
+      "4": {
+        "total": 1,
+        "completed": 1,
+        "on_time": 1
+      },
+      "10": {
+        "total": 1,
+        "completed": 1,
+        "on_time": 1
+      }
+    }
+  },
+  "scheduled_tasks": [
+    {
+      "task_id": "T4",
+      "task_name": "Create UI",
+      "resource_id": "R2",
+      "resource_name": "Bob",
+      "start_time": 0,
+      "end_time": 5,
+      "duration": 5,
+      "deadline": 30,
+      "completed_on_time": true,
+      "profit_earned": 180,
+      "priority": 6
+    },
+    {
+      "task_id": "T1",
+      "task_name": "Design Database",
+      "resource_id": "R1",
+      "resource_name": "Alice",
+      "start_time": 0,
+      "end_time": 4,
+      "duration": 4,
+      "deadline": 24,
+      "completed_on_time": true,
+      "profit_earned": 100,
+      "priority": 5
+    },
+    {
+      "task_id": "T2",
+      "task_name": "Implement API",
+      "resource_id": "R1",
+      "resource_name": "Alice",
+      "start_time": 4,
+      "end_time": 10,
+      "duration": 6,
+      "deadline": 32,
+      "completed_on_time": true,
+      "profit_earned": 200,
+      "priority": 8
+    },
+    {
+      "task_id": "T3",
+      "task_name": "Write Tests",
+      "resource_id": "R3",
+      "resource_name": "Charlie",
+      "start_time": 4,
+      "end_time": 7,
+      "duration": 3,
+      "deadline": 20,
+      "completed_on_time": true,
+      "profit_earned": 150,
+      "priority": 7
+    },
+    {
+      "task_id": "T5",
+      "task_name": "Integration",
+      "resource_id": "R1",
+      "resource_name": "Alice",
+      "start_time": 10,
+      "end_time": 14,
+      "duration": 4,
+      "deadline": 40,
+      "completed_on_time": true,
+      "profit_earned": 250,
+      "priority": 9
+    },
+    {
+      "task_id": "T7",
+      "task_name": "Deployment",
+      "resource_id": "R4",
+      "resource_name": "Diana",
+      "start_time": 14,
+      "end_time": 17,
+      "duration": 3,
+      "deadline": 48,
+      "completed_on_time": true,
+      "profit_earned": 300,
+      "priority": 10
+    },
+    {
+      "task_id": "T9",
+      "task_name": "Fix Bugs",
+      "resource_id": "R3",
+      "resource_name": "Charlie",
+      "start_time": 7,
+      "end_time": 11,
+      "duration": 4,
+      "deadline": 36,
+      "completed_on_time": true,
+      "profit_earned": 140,
+      "priority": 7
+    },
+    {
+      "task_id": "T8",
+      "task_name": "Code Review",
+      "resource_id": "R1",
+      "resource_name": "Alice",
+      "start_time": 14,
+      "end_time": 16,
+      "duration": 2,
+      "deadline": 24,
+      "completed_on_time": true,
+      "profit_earned": 120,
+      "priority": 6
+    },
+    {
+      "task_id": "T10",
+      "task_name": "Performance Test",
+      "resource_id": "R3",
+      "resource_name": "Charlie",
+      "start_time": 14,
+      "end_time": 17,
+      "duration": 3,
+      "deadline": 45,
+      "completed_on_time": true,
+      "profit_earned": 100,
+      "priority": 5
+    },
+    {
+      "task_id": "T6",
+      "task_name": "Documentation",
+      "resource_id": "R5",
+      "resource_name": "Eve",
+      "start_time": 0,
+      "end_time": 2,
+      "duration": 2,
+      "deadline": 50,
+      "completed_on_time": true,
+      "profit_earned": 80,
+      "priority": 4
+    }
+  ],
+  "missed_tasks": [],
+  "summary": {
+    "total_scheduled": 10,
+    "total_missed": 0,
+    "total_tasks": 10
+  }
+}

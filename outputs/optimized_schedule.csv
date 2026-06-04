@@ -1,0 +1,11 @@
+task_id,task_name,resource_id,resource_name,start_time,end_time,duration,deadline,completed_on_time,profit_earned
+T4,Create UI,R2,Bob,0,5,5,30,True,180
+T1,Design Database,R1,Alice,0,4,4,24,True,100
+T2,Implement API,R1,Alice,4,10,6,32,True,200
+T3,Write Tests,R3,Charlie,4,7,3,20,True,150
+T5,Integration,R1,Alice,10,14,4,40,True,250
+T7,Deployment,R4,Diana,14,17,3,48,True,300
+T9,Fix Bugs,R3,Charlie,7,11,4,36,True,140
+T8,Code Review,R1,Alice,14,16,2,24,True,120
+T10,Performance Test,R3,Charlie,14,17,3,45,True,100
+T6,Documentation,R5,Eve,0,2,2,50,True,80

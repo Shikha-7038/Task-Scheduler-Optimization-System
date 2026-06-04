@@ -1,0 +1,6 @@
+resource_id,name,skills,shift_start,shift_end,max_hours_per_day
+R1,Alice,backend|database,9,17,8
+R2,Bob,frontend|ui,9,17,8
+R3,Charlie,qa|testing,10,18,8
+R4,Diana,devops|backend,9,17,8
+R5,Eve,writing|documentation,10,16,6
